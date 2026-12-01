@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Four-Operation Calculator | EdBytes FSD-04</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="calculator-card" aria-labelledby="calculator-title">
+        <header class="card-header">
+          <p class="eyebrow">EdBytes FSD-04</p>
+          <h1 id="calculator-title">Four-Operation Calculator</h1>
+          <p class="subtitle">Enter two numbers and select an arithmetic operation.</p>
+        </header>
+
+        <div class="input-group">
+          <div class="field">
+            <label for="a">First number</label>
+            <input
+              id="a"
+              name="first-number"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              placeholder="e.g. 20"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="field">
+            <label for="b">Second number</label>
+            <input
+              id="b"
+              name="second-number"
+              type="number"
+              step="any"
+              inputmode="decimal"
+              placeholder="e.g. 10"
+              autocomplete="off"
+            >
+          </div>
+        </div>
+
+        <div id="operations" class="operations-grid" role="group" aria-label="Arithmetic operations">
+          <button type="button" class="op-btn op-add" data-op="+">
+            <span class="op-symbol" aria-hidden="true">+</span>
+            <span class="op-label">Add</span>
+          </button>
+          <button type="button" class="op-btn op-subtract" data-op="-">
+            <span class="op-symbol" aria-hidden="true">−</span>
+            <span class="op-label">Subtract</span>
+          </button>
+          <button type="button" class="op-btn op-multiply" data-op="*">
+            <span class="op-symbol" aria-hidden="true">×</span>
+            <span class="op-label">Multiply</span>
+          </button>
+          <button type="button" class="op-btn op-divide" data-op="/">
+            <span class="op-symbol" aria-hidden="true">÷</span>
+            <span class="op-label">Divide</span>
+          </button>
+        </div>
+
+        <div class="result-panel" aria-live="polite">
+          <div class="result-meta">
+            <span class="result-title">Output</span>
+            <span id="expression" class="result-expression">Ready for calculation</span>
+          </div>
+          <p id="result" class="result-display" role="status">—</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
